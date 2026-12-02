@@ -14,3 +14,6 @@ Launch the app and enter your Frigate URL, commonly https://HOST:8971 for the au
 - Two-way audio is available only when the camera, Frigate/go2rtc WebRTC setup, HTTPS, codecs and network configuration support it.
 - This first build does not provide reliable background push notifications. A later release can add a secure push service.
 - Use HTTPS and a secure remote-access method. Do not expose Frigate directly to the public internet.
+
+
+Build workflow configured in `.github/workflows/android.yml`.
