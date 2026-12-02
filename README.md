@@ -17,3 +17,5 @@ Launch the app and enter your Frigate URL, commonly https://HOST:8971 for the au
 
 
 Build workflow configured in `.github/workflows/android.yml`.
+
+APK workflow retry using current SDK package list.
